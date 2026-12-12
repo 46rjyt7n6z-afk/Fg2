@@ -1,0 +1,1 @@
+{"name": "FG2 BM2", "short_name": "FG2", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#101b22", "theme_color": "#101b22", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
